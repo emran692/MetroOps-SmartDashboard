@@ -1,0 +1,5 @@
+useEffect(() => {
+  if (!isLoading && !isAuthenticated) {
+    navigate("/auth", { replace: true });
+  }
+}, [isLoading, isAuthenticated]);
